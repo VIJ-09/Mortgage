@@ -1,0 +1,464 @@
+.dd-page {
+  max-width: 860px;
+  margin: 36px auto;
+  padding: 0 24px 60px;
+}
+.dd-pdf-btn {
+  margin-left: 10px;
+  padding: 8px 12px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.dd-pdf-btn:hover {
+  background: #4338ca;
+}
+.dd-copy-btn {
+  margin-left: 10px;
+  padding: 8px 12px;
+  background: #059669;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.dd-copy-btn:hover {
+  background: #047857;
+}
+.dd-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 20px;
+  transition: color 0.2s;
+}
+.dd-back:hover { color: var(--primary); }
+
+/* ── Card ── */
+.dd-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  padding: 40px 44px;
+  animation: ddSlideUp 0.25s ease;
+  transition: background 0.3s, border-color 0.3s;
+}
+
+/* ── Header ── */
+.dd-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 6px;
+}
+
+.dd-title {
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+  margin: 0 0 4px;
+}
+
+.dd-subtitle {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.dd-header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* ── Badge ── */
+.dd-badge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 99px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  flex-shrink: 0;
+}
+.dd-badge-pending  { background: var(--primary-light); color: var(--primary); }
+.dd-badge-accepted { background: var(--success-light); color: var(--success); }
+.dd-badge-rejected { background: var(--danger-light);  color: var(--danger); }
+
+/* ── Action buttons ── */
+.dd-edit-btn {
+  padding: 8px 18px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--primary);
+  background: transparent;
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.dd-edit-btn:hover { background: var(--primary-light); }
+
+.dd-action-btns { display: flex; gap: 8px; }
+
+.dd-accept-btn {
+  padding: 8px 18px;
+  border-radius: var(--radius-sm);
+  border: none;
+  background: var(--success);
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.dd-accept-btn:hover { opacity: 0.88; transform: translateY(-1px); }
+
+.dd-reject-btn {
+  padding: 8px 18px;
+  border-radius: var(--radius-sm);
+  border: none;
+  background: var(--danger);
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.dd-reject-btn:hover { opacity: 0.88; transform: translateY(-1px); }
+
+/* ── Divider ── */
+.dd-divider {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 24px 0;
+}
+
+/* ── Section ── */
+.dd-section { margin-bottom: 4px; }
+
+.dd-section-title {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+/* ── Grid ── */
+.dd-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.dd-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dd-span2 { grid-column: span 2; }
+
+.dd-label {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+.dd-value {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.dd-value-big {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+/* ── Additional property card ── */
+.dd-additional-prop {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+
+.dd-additional-prop:last-child { margin-bottom: 0; }
+
+.dd-additional-prop-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+/* ── No data placeholder ── */
+.dd-no-data {
+  font-size: 13px;
+  color: var(--text-muted);
+  background: var(--bg-subtle);
+  border: 1.5px dashed var(--border);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  text-align: center;
+}
+
+/* ── Rejection box ── */
+.dd-rejection-box {
+  background: var(--danger-light);
+  border: 1.5px solid var(--danger);
+  border-radius: var(--radius-sm);
+  padding: 14px 18px;
+  font-size: 14px;
+  color: var(--danger);
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+/* ── Re-propose ── */
+.dd-repropose-btn {
+  width: 100%;
+  padding: 12px;
+  border: 2px dashed var(--primary);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.dd-repropose-btn:hover { background: var(--primary-light); }
+
+.dd-repropose-section {
+  background: var(--primary-light);
+  border: 1.5px solid var(--primary);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  animation: ddSlideUp 0.2s ease;
+}
+
+.dd-repropose-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 12px 0 16px;
+}
+
+.dd-rp-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.dd-rp-field label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--primary);
+}
+
+.dd-rp-field input {
+  padding: 9px 12px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border);
+  background: var(--card-bg);
+  color: var(--text-primary);
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s;
+}
+.dd-rp-field input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--primary-glow);
+}
+
+.dd-repropose-actions { display: flex; gap: 10px; }
+
+.dd-btn-submit {
+  padding: 10px 24px;
+  border-radius: var(--radius-sm);
+  border: none;
+  background: var(--success);
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.dd-btn-submit:hover:not(:disabled) { opacity: 0.88; transform: translateY(-1px); }
+.dd-btn-submit:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.dd-btn-cancel {
+  padding: 10px 20px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.dd-btn-cancel:hover { border-color: var(--danger); color: var(--danger); background: var(--danger-light); }
+
+/* ── Modal overlay (shared) ── */
+.dd-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(3px);
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: ddFadeIn 0.15s ease;
+}
+
+/* ── Copy Deal modal ── */
+.dd-copy-modal {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 36px 40px 32px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: var(--shadow-lg);
+  position: relative;
+  text-align: center;
+  animation: ddSlideUp 0.2s ease;
+}
+
+.dd-modal-close {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+.dd-modal-close:hover { background: var(--danger-light); color: var(--danger); border-color: var(--danger); }
+
+.dd-copy-modal-icon {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.dd-copy-modal-title {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin: 0 0 8px;
+}
+
+.dd-copy-modal-sub {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin: 0 0 24px;
+  line-height: 1.5;
+}
+
+.dd-copy-modal-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.dd-copy-modal-btn {
+  width: 100%;
+  padding: 12px 20px;
+  border-radius: var(--radius-sm);
+  border: none;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.dd-copy-modal-btn-clipboard {
+  background: #059669;
+  color: white;
+}
+.dd-copy-modal-btn-clipboard:hover {
+  background: #047857;
+  transform: translateY(-1px);
+}
+
+.dd-copy-modal-btn-similar {
+  background: var(--primary);
+  color: white;
+}
+.dd-copy-modal-btn-similar:hover {
+  opacity: 0.88;
+  transform: translateY(-1px);
+}
+
+/* ── Helpers ── */
+.dd-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+  font-size: 15px;
+  color: var(--text-secondary);
+}
+.dd-error { color: var(--danger); }
+
+/* ── Animations ── */
+@keyframes ddSlideUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes ddFadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  .dd-card { padding: 24px 18px; }
+  .dd-grid { grid-template-columns: 1fr; }
+  .dd-span2 { grid-column: span 1; }
+  .dd-repropose-grid { grid-template-columns: 1fr; }
+  .dd-header { flex-direction: column; }
+  .dd-copy-modal { padding: 28px 20px 24px; }
+}

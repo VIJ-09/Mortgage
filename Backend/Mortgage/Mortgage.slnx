@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Mortgage/Mortgage.csproj" />
+  <Project Path="Mortgage.Tests/Mortgage.Tests.csproj" />
+</Solution>

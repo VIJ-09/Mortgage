@@ -1,0 +1,9 @@
+@echo off
+cd /d "C:\Users\Testing\Desktop\Major_Project\Backend\Mortgage"
+echo Cleaning solution...
+dotnet clean >> "C:\Users\Testing\Desktop\Major_Project\backend_test_output.txt" 2>&1
+echo Building solution...
+dotnet build >> "C:\Users\Testing\Desktop\Major_Project\backend_test_output.txt" 2>&1
+echo Running tests...
+dotnet test Mortgage.Tests --logger "console;verbosity=detailed" >> "C:\Users\Testing\Desktop\Major_Project\backend_test_output.txt" 2>&1
+echo Done.

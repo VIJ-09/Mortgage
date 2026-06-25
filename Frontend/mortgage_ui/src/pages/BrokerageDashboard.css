@@ -1,0 +1,161 @@
+.admin-dashboard-container {
+  min-height: calc(100vh - 64px);
+  background: var(--bg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 48px 24px;
+  transition: background 0.3s ease;
+}
+
+.admin-dashboard-inner {
+  width: 100%;
+  max-width: 900px;
+}
+
+/* =============================================
+   WELCOME HEADER
+   ============================================= */
+.admin-welcome-section {
+  margin-bottom: 36px;
+  text-align: center;
+}
+
+.admin-welcome-text {
+  font-size: 30px;
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+  margin-bottom: 6px;
+}
+
+.admin-welcome-text span {
+  color: var(--primary);
+}
+
+.admin-welcome-sub {
+  font-size: 15px;
+  color: var(--text-secondary);
+}
+
+/* =============================================
+   STATS GRID
+   ============================================= */
+.admin-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.admin-stats-loading {
+  grid-column: span 5;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.admin-stat-card {
+  border-radius: var(--radius-md);
+  padding: 24px 16px 20px;
+  text-align: center;
+  cursor: pointer;
+  position: relative;
+  border: 1px solid transparent;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.admin-stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.admin-stat-card:hover .admin-stat-arrow {
+  opacity: 1;
+  transform: translateX(3px);
+}
+
+.admin-stat-icon {
+  font-size: 26px;
+  margin-bottom: 4px;
+  line-height: 1;
+}
+
+.admin-stat-value {
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.admin-stat-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  opacity: 0.85;
+}
+
+.admin-stat-arrow {
+  font-size: 16px;
+  font-weight: 700;
+  margin-top: 4px;
+  opacity: 0;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+/* =============================================
+   QUICK ACTIONS
+   ============================================= */
+.admin-quick-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.admin-action-btn {
+  padding: 12px 22px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border);
+  background: var(--card-bg);
+  color: var(--text-primary);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.admin-action-btn:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+  background: var(--primary-light);
+}
+
+.admin-action-btn.primary {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+.admin-action-btn.primary:hover {
+  background: var(--primary-hover);
+  border-color: var(--primary-hover);
+  color: white;
+}
+
+/* =============================================
+   RESPONSIVE
+   ============================================= */
+@media (max-width: 700px) {
+  .admin-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .admin-stats-loading {
+    grid-column: span 2;
+  }
+}

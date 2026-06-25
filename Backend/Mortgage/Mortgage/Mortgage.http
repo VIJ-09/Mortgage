@@ -1,0 +1,6 @@
+@Mortgage_HostAddress = http://localhost:5183
+
+GET {{Mortgage_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

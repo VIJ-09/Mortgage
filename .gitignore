@@ -1,0 +1,28 @@
+# ── Backend secrets ──────────────────────────────────────────────────────────
+appsettings.Development.json
+appsettings.Production.json
+*.pfx
+*.p12
+
+# ── Frontend secrets ──────────────────────────────────────────────────────────
+.env
+.env.local
+.env.production
+.env.*.local
+
+# ── Build output ──────────────────────────────────────────────────────────────
+**/bin/
+**/obj/
+**/node_modules/
+**/dist/
+**/.vite/
+
+# ── IDE files ─────────────────────────────────────────────────────────────────
+.vs/
+.vscode/settings.json
+*.user
+*.suo
+
+# ── OS files ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
